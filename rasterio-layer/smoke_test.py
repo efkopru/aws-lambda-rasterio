@@ -1,3 +1,4 @@
+# Copyright 2025-2026 Esad Kopru, https://github.com/efkopru/aws-lambda-rasterio. Reuse only with credit: see LICENSE.md.
 """Check that a built layer zip fits Lambda's limits and that rasterio works.
 
 Run inside the Lambda base image matching the layer's Python version and

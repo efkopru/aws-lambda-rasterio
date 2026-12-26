@@ -1,3 +1,4 @@
+# Copyright 2025-2026 Esad Kopru, https://github.com/efkopru/aws-lambda-rasterio. Reuse only with credit: see LICENSE.md.
 # Builds an AWS Lambda layer containing rasterio (with its bundled GDAL) and numpy.
 #
 # Building on the official Lambda base image guarantees the wheels match the

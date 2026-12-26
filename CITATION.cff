@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Reuse only with credit. If you use any part of this work, give the reference below. LICENSE.md has the rules."
+title: "aws-lambda-rasterio: a Rasterio Layer for AWS Lambda"
+type: software
+abstract: >-
+  An AWS Lambda layer that provides rasterio with its bundled GDAL and numpy, built inside the Lambda
+  base image, plus a script that compresses GeoTIFFs.
+authors:
+  - family-names: "Kopru"
+    given-names: "Esad"
+    website: "https://www.ekopru.com/"
+date-released: 2026-10-01
+url: "https://github.com/efkopru/aws-lambda-rasterio"
+repository-code: "https://github.com/efkopru/aws-lambda-rasterio"
+license-url: "https://github.com/efkopru/aws-lambda-rasterio/blob/main/LICENSE.md"

@@ -1,5 +1,7 @@
 # aws-lambda-rasterio
 
+By [Esad Kopru](https://www.ekopru.com/). Reuse only with credit: see [Credit and reuse](#credit-and-reuse).
+
 An AWS Lambda layer that provides [rasterio](https://rasterio.readthedocs.io/)
 (with its bundled GDAL) and numpy, plus a helper script for compressing
 GeoTIFFs.
@@ -100,3 +102,11 @@ aws s3 cp --request-payer requester \
   s3://usgs-landsat/collection02/level-2/standard/oli-tirs/2025/027/037/LC09_L2SP_027037_20250520_20250521_02_T1/ \
   rasterio-layer/images/ --recursive --exclude "*" --include "*_SR_B[1-5].TIF"
 ```
+
+## Credit and reuse
+
+© 2025-2026 Esad Kopru. Reuse only with credit. You may quote, copy, share, or adapt any part of this work, including its code, build files, and text, only with this reference:
+
+> Esad Kopru, *aws-lambda-rasterio: a Rasterio Layer for AWS Lambda*, 2026, https://github.com/efkopru/aws-lambda-rasterio
+
+[LICENSE.md](LICENSE.md) has the full rules, and lists the material from others that needs its own credit.

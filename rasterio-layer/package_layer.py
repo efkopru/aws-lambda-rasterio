@@ -1,3 +1,4 @@
+# Copyright 2025-2026 Esad Kopru, https://github.com/efkopru/aws-lambda-rasterio. Reuse only with credit: see LICENSE.md.
 """Trim an installed layer directory and zip it.
 
 Run inside the build image after ``pip install -t <layer_dir>/python``. Uses only

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright 2025-2026 Esad Kopru, https://github.com/efkopru/aws-lambda-rasterio. Reuse only with credit: see LICENSE.md.
 # Build the rasterio Lambda layer zip with Docker.
 #
 # Usage: ./build.sh [x86_64|arm64] [python-version]

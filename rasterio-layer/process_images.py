@@ -1,3 +1,4 @@
+# Copyright 2025-2026 Esad Kopru, https://github.com/efkopru/aws-lambda-rasterio. Reuse only with credit: see LICENSE.md.
 """Compress GeoTIFFs in a folder using rasterio.
 
 Two modes are available:

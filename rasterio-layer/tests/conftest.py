@@ -1,3 +1,4 @@
+# Copyright 2025-2026 Esad Kopru, https://github.com/efkopru/aws-lambda-rasterio. Reuse only with credit: see LICENSE.md.
 import sys
 from pathlib import Path
 
